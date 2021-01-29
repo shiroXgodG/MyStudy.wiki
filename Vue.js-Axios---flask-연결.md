@@ -10,14 +10,6 @@ export default {
             quizpacks:[]
         }
     },
-    /*
-    
-    computed: {
-      rows() {
-        return this.quizpacks.length
-      }
-    },
-    */
    methods:{
         caution:function(){
             alert('아직 퀴즈를 출제할 수 없습니다!')
