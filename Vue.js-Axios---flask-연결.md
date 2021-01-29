@@ -1,5 +1,5 @@
 `
-`import axios from 'axios';
+import axios from 'axios';
 
 //텍스트 자르기
 export default {
@@ -42,7 +42,7 @@ export default {
     },
     rows() {
         return this.quizpacks.length
-    }`
+    }
 
 
 `
