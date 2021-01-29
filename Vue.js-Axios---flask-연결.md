@@ -1,3 +1,4 @@
+`
 `import axios from 'axios';
 
 //텍스트 자르기
@@ -42,3 +43,6 @@ export default {
     rows() {
         return this.quizpacks.length
     }`
+
+
+`
